@@ -34,6 +34,6 @@ I contribute regularly to open-source projects, including [Express](https://gith
 
 ## Hackathons
 
-Six wins, including first place for a trading agent among 2,500+ participants, second at the Sharjah Tourism Innovation Hackathon (200+ teams), and top three at the University of Dubai Pitch Competition. Finalist at the RTA Hackathon and MedHack.
+Nine wins at hackathons run by Sheraa, Google, RTA, AWS, Careem, lablab.ai and others, including first place for a trading agent among 2,500+ participants.
 
 **Stack:** TypeScript, Python, React, Next.js, Node.js, LangGraph, CAD
