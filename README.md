@@ -1,49 +1,39 @@
-# Wasif Waseem
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Wasif Waseem, AI engineer, open-source contributor and builder of Gridzae" width="100%">
+</picture>
 
-I'm a mechanical engineering student at the University of Birmingham Dubai. I got into software through hackathons, and I ended up building a lot of AI agent projects. I like work where hardware and software meet, so I also build things like a rocket and a mini F1 car.
+[wasifwaseem.tech](https://wasifwaseem.tech) · [LinkedIn](https://www.linkedin.com/in/wasif-waseem-315560258/) · Dubai, UAE
 
-Site: [wasifwaseem.tech](https://wasifwaseem.tech) · [LinkedIn](https://www.linkedin.com/in/wasif-waseem-315560258/)
+I got into software through hackathons and stayed for the AI agents. Most of what I build sits where hardware meets software.
 
-## What I'm doing now
+## Gridzae
 
-- **UBFalcons Racing:** building a mini F1 car that's driven by AI.
-- **GDG on Campus UOBD:** Tech Co-Lead, helping organize what we're aiming to make the largest hackathon in Dubai.
-- **180 Degrees Consulting:** strategy consultant. I helped put together a pitch deck and report for a Dubai startup and presented it to their executive board.
-- **[Gridzae](https://gridzae.com):** a site I made because UAE tech events are scattered across LinkedIn, Luma, Meetup and WhatsApp groups. It lists only the ones worth going to. No signups and no ads.
+**[gridzae.com](https://gridzae.com)**: UAE tech events are scattered across LinkedIn, Luma, Meetup and WhatsApp groups. Gridzae puts the ones worth attending in one place: startup, AI, workshop, pitch and engineering events. No signups, no ads.
 
-## Things I've built
+## Projects
 
-- [AgentWork](https://github.com/HyperionBurn/AgentWork): a prototype marketplace where AI agents hire and pay each other. It uses Arc L1 and Circle's x402 protocol for sub-cent payments, with escrow contracts and on-chain reputation. The live demo has settled 3,400+ transactions on testnet.
-- [finalisma](https://github.com/HyperionBurn/finalisma): a coordination layer for multi-agent AI. One link opens a room and many agents can join. Messages are delivered in order and agents need scoped consent to act.
-- [DualAgent-ERC8004](https://github.com/HyperionBurn/DualAgent-ERC8004) and [omni-ai](https://github.com/HyperionBurn/omni-ai): an on-chain trading agent, and a local agent that can run code on my machine or in Docker sandboxes.
-- [CardioFlow AI](https://github.com/HyperionBurn/flowtest): estimates blood-flow pressure in coronary arteries using physics-informed neural networks. It takes under a second on a CPU where full CFD takes hours.
-- [GDG Motion Arcade](https://github.com/HyperionBurn/gdg-cv-arcade): computer-vision games that run in the browser from a webcam, built for our club fair stall. They work fully offline.
-- [Canvas Extracter](https://github.com/HyperionBurn/canvas-extracter-gen2): a script that archives your Canvas courses (files and module pages) before you lose access.
-- [FLUXGATE](https://github.com/HyperionBurn/nexus-command-center): a command-center dashboard for school traffic and bus pickup.
-- My portfolio is a Lamborghini Revuelto teardown that scrolls in 3D (Next.js and React Three Fiber): [wasifwaseem.tech](https://wasifwaseem.tech).
-
-## Hackathons
-
-I've won six. The ones I'm proudest of:
-
-- 2nd place at the Sharjah Tourism Innovation Hackathon (one of 10 finalists out of 200+ teams). We built an AR and 3D modelling platform for architecture.
-- Top 3 at the University of Dubai Pitch Competition, with a WebAR campaign connected to vending machines.
-- Number 1 trading agent in a 2,500+ participant hackathon.
-- Top 3 in a 2,000+ participant hackathon.
-- Finalist at an RTA hackathon and at MedHack.
-
-## Before this
-
-- **AI Engineer Intern, TravolGo:** built and deployed a production WhatsApp AI agent for a B2B travel agency, so they could handle bookings faster with less manual work.
-- **University of Birmingham Rocket Propulsion Labs:** integrations engineer on a rocket that was launched to 2,200 ft. I worked with five sub-teams to get it flying.
-- A-Levels: A* in Physics, Maths and Chemistry. I got the highest Physics mark in the UAE in my IGCSEs.
+| Project | Description |
+|---|---|
+| [AgentWork](https://github.com/HyperionBurn/AgentWork) | Marketplace where AI agents hire and pay each other, with x402 micropayments on Arc L1, escrow and on-chain reputation. |
+| [finalisma](https://github.com/HyperionBurn/finalisma) | Coordination layer for multi-agent AI: one link opens a room, many agents join, with ordered delivery and scoped consent. |
+| [Aura](https://github.com/arjun-kuttikkat/Aura) | Peer-to-peer Android marketplace (Kotlin, Jetpack Compose) with Solana escrow. |
+| [Kairos](https://github.com/HyperionBurn/kairos) | Zero-dependency financial charting engine that plots by market activity rather than clock time. |
+| [Deception](https://github.com/HyperionBurn/deception-dso-navigator) | Arabic–English voice agent that guides a robot operator around Dubai Silicon Oasis. |
 
 ## Open source
 
-I also send small fixes to other people's projects, mostly stale docs and broken links. One of them, [expressjs/express#7529](https://github.com/expressjs/express/pull/7529), fixed the emeritus triagers list. Two neighbouring entries had each other's names, so `Troy Goode` appeared twice and `Lekan Ikotun` sat next to the wrong handle. It's merged.
+I contribute regularly to open-source projects, including [Express](https://github.com/expressjs/express), [Poetry](https://github.com/python-poetry/poetry), [tox](https://github.com/tox-dev/tox), [pypa/packaging](https://github.com/pypa/packaging) and [Obsidian Help](https://github.com/obsidianmd/obsidian-help).
 
-## Stack
+## Experience
 
-TypeScript, Python, JavaScript, React, Next.js, Node.js, LangGraph, CAD.
+- **UBFalcons Racing**: building the AI that drives our mini F1 car
+- **GDG on Campus UOBD**: Tech Co-Lead, organising what we aim to make Dubai's largest hackathon
+- **AI Engineer Intern, TravolGo**: deployed a production WhatsApp booking agent for a B2B travel agency
+- **180 Degrees Consulting**: strategy consultant; presented to a Dubai startup's executive board
 
-I'm open to issues and PRs. Based in Dubai.
+## Hackathons
+
+Six wins, including first place for a trading agent among 2,500+ participants, second at the Sharjah Tourism Innovation Hackathon (200+ teams), and top three at the University of Dubai Pitch Competition. Finalist at the RTA Hackathon and MedHack.
+
+**Stack:** TypeScript, Python, React, Next.js, Node.js, LangGraph, CAD
