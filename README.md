@@ -27,8 +27,9 @@ I contribute regularly to open-source projects, including [Express](https://gith
 
 ## Experience
 
-- **UBFalcons Racing**: building the AI that drives our mini F1 car
-- **GDG on Campus UOBD**: Tech Co-Lead, organising what we aim to make Dubai's largest hackathon
+- **UBFalcons Racing**: leading a team of 70+ building an AI-driven mini F1 car
+- **GDG on Campus UOBD**: Tech Co-Lead, organising hackathons, including what we aim to make Dubai's largest
+- **ACM UOBD**: organising hackathons
 - **AI Engineer Intern, TravolGo**: deployed a production WhatsApp booking agent for a B2B travel agency
 - **180 Degrees Consulting**: strategy consultant; presented to a Dubai startup's executive board
 
